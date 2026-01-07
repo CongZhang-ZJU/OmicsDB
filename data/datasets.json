@@ -1,0 +1,331 @@
+[
+  {
+    "accession": "GSE202069",
+    "omics": "bulk_rnaseq",
+    "organism": "human",
+    "disease": "HCC",
+    "endpoints": [
+      "OS",
+      "PFI"
+    ],
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202069"
+    },
+    "notes": "RNA-seq队列",
+    "collections": [
+      "immunotherapy"
+    ]
+  },
+  {
+    "accession": "GSE222334",
+    "omics": "bulk_rnaseq",
+    "organism": "human",
+    "disease": "HCC",
+    "endpoints": [
+      "OS"
+    ],
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222334"
+    }
+  },
+  {
+    "accession": "TCGA-LIHC",
+    "omics": "bulk_rnaseq",
+    "organism": "human",
+    "disease": "HCC",
+    "tumor_n": 64,
+    "endpoints": [
+      "OS",
+      "RFS"
+    ],
+    "curation_status": "processed",
+    "links": {
+      "primary_url": "https://portal.gdc.cancer.gov/projects/TCGA-LIHC"
+    },
+    "notes": "TCGA肝癌队列"
+  },
+  {
+    "accession": "ICGC-LIRI-JP",
+    "omics": "bulk_rnaseq",
+    "organism": "human",
+    "disease": "HCC",
+    "curation_status": "pending",
+    "links": {
+      "primary_url": "https://dcc.icgc.org/projects/LIRI-JP"
+    },
+    "notes": "ICGC日本肝癌队列"
+  },
+  {
+    "accession": "GSE76427",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "Illumina GPL10558",
+    "tumor_n": 115,
+    "normal_n": 52,
+    "endpoints": [
+      "OS",
+      "RFS",
+      "TNM",
+      "BCLC"
+    ],
+    "curation_status": "processed",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76427"
+    },
+    "notes": "处理完毕"
+  },
+  {
+    "accession": "GSE144269",
+    "omics": "bulk_rnaseq",
+    "organism": "human",
+    "disease": "HCC",
+    "tumor_n": 70,
+    "normal_n": 70,
+    "endpoints": [
+      "OS"
+    ],
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144269"
+    },
+    "notes": "HCC+配对癌旁",
+    "collections": [
+      "paired"
+    ]
+  },
+  {
+    "accession": "GSE10141",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "tumor_n": 80,
+    "endpoints": [
+      "OS"
+    ],
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10141"
+    }
+  },
+  {
+    "accession": "GSE10186",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "tumor_n": 118,
+    "endpoints": [
+      "OS"
+    ],
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10186"
+    }
+  },
+  {
+    "accession": "GSE104580",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "GPL570",
+    "tumor_n": 147,
+    "endpoints": [
+      "TACE"
+    ],
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104580"
+    },
+    "notes": "81个R+66个Non-R TACE治疗",
+    "collections": [
+      "immunotherapy"
+    ]
+  },
+  {
+    "accession": "GSE14520",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "Affymetrix GPL571, GPL3921",
+    "tumor_n": 247,
+    "normal_n": 241,
+    "endpoints": [
+      "OS",
+      "RFS"
+    ],
+    "curation_status": "processed",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE14520"
+    },
+    "notes": "经典HCC芯片数据"
+  },
+  {
+    "accession": "GSE25097",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "Affymetrix GPL10687",
+    "tumor_n": 268,
+    "normal_n": 249,
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE25097"
+    },
+    "notes": "含肝硬化组织"
+  },
+  {
+    "accession": "GSE36376",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "Illumina GPL10558",
+    "tumor_n": 240,
+    "normal_n": 193,
+    "endpoints": [
+      "TNM"
+    ],
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE36376"
+    },
+    "notes": "有TNM信息"
+  },
+  {
+    "accession": "GSE54236",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "Agilent GPL6480",
+    "tumor_n": 81,
+    "normal_n": 80,
+    "endpoints": [
+      "OS"
+    ],
+    "curation_status": "issue",
+    "issue_tags": [
+      "missing_survival"
+    ],
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54236"
+    },
+    "notes": "所有病人生存状态都为1"
+  },
+  {
+    "accession": "GSE113996",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "Affymetrix GPL16043",
+    "tumor_n": 20,
+    "normal_n": 20,
+    "curation_status": "issue",
+    "issue_tags": [
+      "negative_values"
+    ],
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113996"
+    },
+    "notes": "有负值"
+  },
+  {
+    "accession": "GSE20017",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "Illumina GPL8432",
+    "tumor_n": 100,
+    "normal_n": 97,
+    "curation_status": "issue",
+    "issue_tags": [
+      "negative_values"
+    ],
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE20017"
+    },
+    "notes": "有负值不会处理"
+  },
+  {
+    "accession": "GSE140901",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140901"
+    },
+    "notes": "肝癌患者PD-1治疗 DSP数据",
+    "collections": [
+      "immunotherapy"
+    ]
+  },
+  {
+    "accession": "GSE215011",
+    "omics": "bulk_rnaseq",
+    "organism": "human",
+    "disease": "HCC",
+    "tumor_n": 5,
+    "normal_n": 5,
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215011"
+    },
+    "notes": "接受Nivolumab 5个响应5个非响应",
+    "collections": [
+      "immunotherapy"
+    ]
+  },
+  {
+    "accession": "Lifeome-ST-HCC",
+    "omics": "spatial",
+    "organism": "human",
+    "disease": "HCC",
+    "tumor_n": 7,
+    "curation_status": "processed",
+    "links": {
+      "primary_url": "http://lifeome.net/supp/livercancer-st/data.htm"
+    },
+    "notes": "Science Advances 2021空转数据",
+    "collections": [
+      "spatial"
+    ]
+  },
+  {
+    "accession": "GSE84005",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "Affymetrix GPL5175",
+    "tumor_n": 38,
+    "normal_n": 38,
+    "endpoints": [
+      "TNM"
+    ],
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84005"
+    },
+    "notes": "配对样本",
+    "collections": [
+      "paired"
+    ]
+  },
+  {
+    "accession": "GSE57957",
+    "omics": "microarray",
+    "organism": "human",
+    "disease": "HCC",
+    "platform": "Illumina GPL10558",
+    "tumor_n": 39,
+    "normal_n": 39,
+    "curation_status": "pending",
+    "links": {
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57957"
+    },
+    "notes": "配对样本",
+    "collections": [
+      "paired"
+    ]
+  }
+]

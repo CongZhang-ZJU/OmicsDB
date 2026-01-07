@@ -1,0 +1,21 @@
+accession,omics,organism,disease,platform,tumor_n,normal_n,endpoints,curation_status,issue_tags,geo_url,primary_url,download_url,attachments,notes,collections
+GSE202069,bulk_rnaseq,human,HCC,,,,"OS,PFI",pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202069,,,,RNA-seq队列,immunotherapy
+GSE222334,bulk_rnaseq,human,HCC,,,,OS,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222334,,,,,
+TCGA-LIHC,bulk_rnaseq,human,HCC,,64,,"OS,RFS",processed,,,https://portal.gdc.cancer.gov/projects/TCGA-LIHC,,,TCGA肝癌队列,
+ICGC-LIRI-JP,bulk_rnaseq,human,HCC,,,,,pending,,,https://dcc.icgc.org/projects/LIRI-JP,,,ICGC日本肝癌队列,
+GSE76427,microarray,human,HCC,Illumina GPL10558,115,52,"OS,RFS,TNM,BCLC",processed,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76427,,,,处理完毕,
+GSE144269,bulk_rnaseq,human,HCC,,70,70,OS,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144269,,,,HCC+配对癌旁,paired
+GSE10141,microarray,human,HCC,,80,,OS,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10141,,,,,
+GSE10186,microarray,human,HCC,,118,,OS,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10186,,,,,
+GSE104580,microarray,human,HCC,GPL570,147,,TACE,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104580,,,,81个R+66个Non-R TACE治疗,immunotherapy
+GSE14520,microarray,human,HCC,"Affymetrix GPL571, GPL3921",247,241,"OS,RFS",processed,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE14520,,,,经典HCC芯片数据,
+GSE25097,microarray,human,HCC,Affymetrix GPL10687,268,249,,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE25097,,,,含肝硬化组织,
+GSE36376,microarray,human,HCC,Illumina GPL10558,240,193,TNM,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE36376,,,,有TNM信息,
+GSE54236,microarray,human,HCC,Agilent GPL6480,81,80,OS,issue,missing_survival,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54236,,,,所有病人生存状态都为1,
+GSE113996,microarray,human,HCC,Affymetrix GPL16043,20,20,,issue,negative_values,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113996,,,,有负值,
+GSE20017,microarray,human,HCC,Illumina GPL8432,100,97,,issue,negative_values,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE20017,,,,有负值不会处理,
+GSE140901,microarray,human,HCC,,,,,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140901,,,,肝癌患者PD-1治疗 DSP数据,immunotherapy
+GSE215011,bulk_rnaseq,human,HCC,,5,5,,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215011,,,,接受Nivolumab 5个响应5个非响应,immunotherapy
+Lifeome-ST-HCC,spatial,human,HCC,,7,,,processed,,,http://lifeome.net/supp/livercancer-st/data.htm,,,Science Advances 2021空转数据,spatial
+GSE84005,microarray,human,HCC,Affymetrix GPL5175,38,38,TNM,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84005,,,,配对样本,paired
+GSE57957,microarray,human,HCC,Illumina GPL10558,39,39,,pending,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57957,,,,配对样本,paired

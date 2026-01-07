@@ -1,0 +1,252 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 导入 Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+
+/* ============================================================
+   基础样式
+   ============================================================ */
+
+:root {
+  /* 背景渐变 */
+  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+  
+  /* 卡片背景 */
+  --card-bg: rgba(30, 41, 59, 0.8);
+  --card-border: rgba(71, 85, 105, 0.5);
+  
+  /* 表格行条纹 */
+  --stripe-bg: rgba(51, 65, 85, 0.3);
+}
+
+body {
+  @apply bg-slate-900 text-slate-100;
+  background: var(--bg-gradient);
+  min-height: 100vh;
+}
+
+/* ============================================================
+   卡片样式
+   ============================================================ */
+
+.card {
+  @apply rounded-xl border backdrop-blur-sm;
+  background: var(--card-bg);
+  border-color: var(--card-border);
+}
+
+.card-header {
+  @apply px-6 py-4 border-b;
+  border-color: var(--card-border);
+}
+
+.card-body {
+  @apply p-6;
+}
+
+/* ============================================================
+   表格样式
+   ============================================================ */
+
+.data-table {
+  @apply w-full text-sm;
+}
+
+.data-table thead {
+  @apply sticky top-0 z-10;
+  background: rgba(15, 23, 42, 0.95);
+}
+
+.data-table th {
+  @apply px-4 py-3 text-left font-semibold text-slate-300 border-b border-slate-700;
+}
+
+.data-table td {
+  @apply px-4 py-3 border-b border-slate-800;
+}
+
+.data-table tbody tr:nth-child(even) {
+  background: var(--stripe-bg);
+}
+
+.data-table tbody tr:hover {
+  @apply bg-slate-700/50;
+}
+
+/* ============================================================
+   徽章/标签样式
+   ============================================================ */
+
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.badge-primary {
+  @apply bg-primary-500/20 text-primary-300 border border-primary-500/30;
+}
+
+.badge-accent {
+  @apply bg-accent-500/20 text-accent-300 border border-accent-500/30;
+}
+
+.badge-success {
+  @apply bg-emerald-500/20 text-emerald-300 border border-emerald-500/30;
+}
+
+.badge-warning {
+  @apply bg-amber-500/20 text-amber-300 border border-amber-500/30;
+}
+
+.badge-error {
+  @apply bg-rose-500/20 text-rose-300 border border-rose-500/30;
+}
+
+.badge-neutral {
+  @apply bg-slate-500/20 text-slate-300 border border-slate-500/30;
+}
+
+/* ============================================================
+   按钮样式
+   ============================================================ */
+
+.btn {
+  @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium transition-all duration-200;
+  @apply focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-slate-900;
+}
+
+.btn-primary {
+  @apply bg-primary-600 text-white hover:bg-primary-500 focus:ring-primary-500;
+}
+
+.btn-secondary {
+  @apply bg-slate-700 text-slate-200 hover:bg-slate-600 focus:ring-slate-500;
+}
+
+.btn-ghost {
+  @apply bg-transparent text-slate-300 hover:bg-slate-700/50 focus:ring-slate-500;
+}
+
+/* ============================================================
+   输入框样式
+   ============================================================ */
+
+.input {
+  @apply w-full px-4 py-2 rounded-lg border transition-colors duration-200;
+  @apply bg-slate-800/50 border-slate-600 text-slate-100 placeholder-slate-400;
+  @apply focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500;
+}
+
+.input-search {
+  @apply pl-10; /* 为搜索图标留空间 */
+}
+
+/* ============================================================
+   链接样式
+   ============================================================ */
+
+.link {
+  @apply text-primary-400 hover:text-primary-300 underline underline-offset-2 transition-colors;
+}
+
+/* ============================================================
+   过滤器面板样式
+   ============================================================ */
+
+.filter-section {
+  @apply mb-4;
+}
+
+.filter-label {
+  @apply block text-sm font-medium text-slate-400 mb-2;
+}
+
+.filter-chips {
+  @apply flex flex-wrap gap-2;
+}
+
+.filter-chip {
+  @apply px-3 py-1.5 rounded-lg text-sm font-medium cursor-pointer transition-all duration-200;
+  @apply bg-slate-700/50 text-slate-300 border border-slate-600;
+  @apply hover:bg-slate-600/50 hover:border-slate-500;
+}
+
+.filter-chip.active {
+  @apply bg-primary-600/30 text-primary-300 border-primary-500;
+}
+
+/* ============================================================
+   详情页样式
+   ============================================================ */
+
+.detail-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+}
+
+.detail-item {
+  @apply flex flex-col;
+}
+
+.detail-label {
+  @apply text-sm font-medium text-slate-400 mb-1;
+}
+
+.detail-value {
+  @apply text-slate-100;
+}
+
+/* ============================================================
+   空状态样式
+   ============================================================ */
+
+.empty-state {
+  @apply flex flex-col items-center justify-center py-16 text-slate-400;
+}
+
+.empty-state-icon {
+  @apply w-16 h-16 mb-4 opacity-50;
+}
+
+.empty-state-title {
+  @apply text-lg font-medium mb-2;
+}
+
+.empty-state-description {
+  @apply text-sm text-slate-500;
+}
+
+/* ============================================================
+   动画
+   ============================================================ */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* 表格行入场动画 */
+.data-table tbody tr {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.data-table tbody tr:nth-child(1) { animation-delay: 0.02s; }
+.data-table tbody tr:nth-child(2) { animation-delay: 0.04s; }
+.data-table tbody tr:nth-child(3) { animation-delay: 0.06s; }
+.data-table tbody tr:nth-child(4) { animation-delay: 0.08s; }
+.data-table tbody tr:nth-child(5) { animation-delay: 0.1s; }
+.data-table tbody tr:nth-child(6) { animation-delay: 0.12s; }
+.data-table tbody tr:nth-child(7) { animation-delay: 0.14s; }
+.data-table tbody tr:nth-child(8) { animation-delay: 0.16s; }
+.data-table tbody tr:nth-child(9) { animation-delay: 0.18s; }
+.data-table tbody tr:nth-child(10) { animation-delay: 0.2s; }
